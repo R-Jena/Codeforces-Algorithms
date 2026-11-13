@@ -14,7 +14,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
 | [Hey It's Me Souvlakity](../Game_Theory/2261A_Souvlakity.go) | Game Theory | O(N) | O(1) | Binary string ownership range evaluation; score = lastIndex('1') - firstIndex('1') for count >= 3, with base states for count <= 2 |
-| [I Know About a Million Things](../Game_Theory/2261C_i_know_about_a_million_things.go) | Game Theory | O(N) -> Pure byte-level custom parser. Zero reflection overhead. | O(1) -> Absolute bare-metal. Slices bypassed entirely. | Parity state-space reduction; terminal losing states: (evens == 0 && odds == 3) \|\| (evens == 1 && odds == 1) |
+| [I Know About a Million Things](../Game_Theory/2261C_I_Know_About_a_Million_Things.go) | Game Theory | O(N) -> Pure byte-level custom parser. Zero reflection overhead. | O(1) -> Absolute bare-metal. Slices bypassed entirely. | Parity state-space reduction; terminal losing states: (evens == 0 && odds == 3) \|\| (evens == 1 && odds == 1) |
 | [MEX Game](../Game_Theory/2271B_MEX_Game.cpp) | Game Theory / Math | O(N) -> Single frequency pass. | O(N) -> Frequency array storage. | Find smallest M where count[M] < 2k. Alice wins iff count[M] == 2k - 1. |
 | [Alice, Bob and Stones](../Game_Theory/2290E_Alice_Bob_Stones.cpp) | Game Theory / Math | O(N) -> Single pass parity calculation. | O(1) -> Zero memory allocation overhead. | Game is fixed-length. Moves parity depends only on piles where i % (k + 1) == 1. |
 
@@ -41,12 +41,12 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
-| [Monocarp and Projects](../Math/2260B_monocarp_and_projects.go) | Math | O(min(k, y - x)) | O(1) | (y + i) % (x + i) == (y - x) % (x + i); early termination with remaining * (y - x) when x + i > y - x |
+| [Monocarp and Projects](../Math/2260B_Monocarp_and_Projects.go) | Math | O(min(k, y - x)) | O(1) | (y + i) % (x + i) == (y - x) % (x + i); early termination with remaining * (y - x) when x + i > y - x |
 | [GCD Treasury](../Math/2267C_GCD_Treasury.cpp) | Math / Greedy / Number Theory | O(sqrt(X) + N * k) -> Factorize X only, then sweep array for each prime factor. | O(N) -> Array storage only. | max over all prime factors 'p' of x: sum of all a_i where a_i % p == 0 |
 | [KiaKio](../Math/2269B_KiaKio.go) | Math | O(N) | O(N) | Sum of digit squares cycle convergence followed by combinatorics sum(c * (c - 1) / 2) over equivalence classes |
 | [Robot Odd Moves](../Math/2271A_Robot_Odd_Moves.go) | Math | O(1) -> Pure mathematical parity evaluation. | O(1) -> Bare-metal constant space. | if b > a+1 { -1 } else if a%2 == b%2 { a } else { a+1 } |
 | [The Projections of Paco](../Math/2274A_The_Projections_of_Paco.go) | Math | O(N) | O(1) | pos = 2 * a_i - pos; solve for initial p giving final pos = 0 |
-| [In Search of Convenience](../Math/2275A_in_search_of_convenience.go) | Math | O(1) | O(1) | (x - x0)^2 + (y - y0)^2 = R^2; setting y = y0 simplifies to (x0 + R, y0) |
+| [In Search of Convenience](../Math/2275A_In_Search_of_Convenience.go) | Math | O(1) | O(1) | (x - x0)^2 + (y - y0)^2 = R^2; setting y = y0 simplifies to (x0 + R, y0) |
 | [Perfect Sandwiches](../Math/2276A_Perfect_Sandwiches.go) | Math | O(1) -> Pure mathematical derivation, zero loops. | O(1) -> Only primitive variables used. | min(b, a - b) if a > b else -1 |
 | [Problem from Dolgoderevenskoye](../Math/2289A_Problem_from_Dolgoderevenskoye.go) | Math / Number Theory / Game Theory | O(1) per test case -> Single bitwise AND check. | O(1) -> Fixed 64KB I/O buffers, zero heap allocations per query. | O == E iff v2(x) == 1 iff (x & 3) == 2; Artem wins iff (x & 3) != 2 |
 | [Problem from Malinovka](../Math/2289F_Problem_from_Malinovka.cpp) | Math / Number Theory / Graphs | O(N sqrt(N) * density) -> Bit-packed L3-cache-friendly triangle listing. | O(N log N) -> Compressed uint16_t/uint32_t flat arrays (~19 MB). | x=pq*u^2, y=qr*v^2, z=rp*w^2; p=1 folded on-the-fly, p>=2 via single-fetch tag_w[] |
@@ -78,7 +78,7 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
-| [Did Not Go to Print](../Stacks/2275B_did_not_go_to_print.go) | Stacks | O(N) | O(N) | Monotonic stack simulation for document cancellation ('1' push, '2' pop/print, '3' print) |
+| [Did Not Go to Print](../Stacks/2275B_Did_Not_Go_to_Print.go) | Stacks | O(N) | O(N) | Monotonic stack simulation for document cancellation ('1' push, '2' pop/print, '3' print) |
 | [Problem from Ust-Katav](../Stacks/2289C_Problem_from_Ust_Katav.cpp) | Stacks / Math / Monotonic Stack | O(N) -> Single-pass monotonic stack without L/R arrays. | O(N) -> Only two flat int arrays (~1.6 MB), ZERO heap allocation. | a = i - L[i], b = R[i] - i; contribution = (a == 1 \|\| b == 1) ? (a + b - 1) : 2 |
 
 ## Strings

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T06:48:42.467028+00:00",
+  "generated_at": "2026-12-01T06:55:33.758985+00:00",
   "stats": {
     "total_solved": 41,
     "by_language": {
@@ -58,7 +58,7 @@
         "space_complexity": "O(1) -> Absolute bare-metal. Slices bypassed entirely.",
         "formula_used": "Parity state-space reduction; terminal losing states: (evens == 0 && odds == 3) || (evens == 1 && odds == 1)",
         "language": "Go",
-        "file": "Game_Theory/2261C_i_know_about_a_million_things.go",
+        "file": "Game_Theory/2261C_I_Know_About_a_Million_Things.go",
         "has_tests": false
       },
       {
@@ -208,7 +208,7 @@
         "space_complexity": "O(1)",
         "formula_used": "(y + i) % (x + i) == (y - x) % (x + i); early termination with remaining * (y - x) when x + i > y - x",
         "language": "Go",
-        "file": "Math/2260B_monocarp_and_projects.go",
+        "file": "Math/2260B_Monocarp_and_Projects.go",
         "has_tests": false
       },
       {
@@ -268,7 +268,7 @@
         "space_complexity": "O(1)",
         "formula_used": "(x - x0)^2 + (y - y0)^2 = R^2; setting y = y0 simplifies to (x0 + R, y0)",
         "language": "Go",
-        "file": "Math/2275A_in_search_of_convenience.go",
+        "file": "Math/2275A_In_Search_of_Convenience.go",
         "has_tests": false
       },
       {
@@ -420,7 +420,7 @@
         "space_complexity": "O(N)",
         "formula_used": "Monotonic stack simulation for document cancellation ('1' push, '2' pop/print, '3' print)",
         "language": "Go",
-        "file": "Stacks/2275B_did_not_go_to_print.go",
+        "file": "Stacks/2275B_Did_Not_Go_to_Print.go",
         "has_tests": false
       },
       {
