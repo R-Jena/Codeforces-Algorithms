@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-11-28T06:14:01.884484+00:00",
+  "benchmark_timestamp": "2026-11-29T06:36:36.784194+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 38,
+  "total_solutions": 39,
   "results": [
     {
       "file": "Binary_Search/2290G1_Lakeside_Trail_Easy.cpp",
@@ -216,6 +216,12 @@
     {
       "file": "Trees/2290H_Extra_Road.cpp",
       "language": "C++",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Trees/2292H_Missed_Call.go",
+      "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },

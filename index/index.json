@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T06:14:01.935937+00:00",
+  "generated_at": "2026-11-29T06:36:36.831120+00:00",
   "stats": {
-    "total_solved": 38,
+    "total_solved": 39,
     "by_language": {
-      "Go": 18,
+      "Go": 19,
       "C++": 20
     },
     "categories_count": 11
@@ -459,6 +459,18 @@
         "formula_used": "K = max(third_max_at_root, max_{x!=1}(second_max_at_x)); ans = n - K",
         "language": "C++",
         "file": "Trees/2290H_Extra_Road.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292H",
+        "problem_name": "Missed Call",
+        "title": "Missed Call",
+        "category": "Trees / DP / Graphs",
+        "time_complexity": "O(N + M) -> Two linear passes with raw syscall I/O & GC disabled.",
+        "space_complexity": "O(N + M) -> In-place uint64 bit-packing (nu|nv overwritten by ans).",
+        "formula_used": "data[i] = (nu<<32)|nv in forward pass; overwritten by nu*rnv + nv*rnu in backward pass",
+        "language": "Go",
+        "file": "Trees/2292H_Missed_Call.go",
         "has_tests": false
       }
     ],
