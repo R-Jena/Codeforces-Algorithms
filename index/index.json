@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T06:36:36.831120+00:00",
+  "generated_at": "2026-11-30T09:49:30.458059+00:00",
   "stats": {
-    "total_solved": 39,
+    "total_solved": 40,
     "by_language": {
       "Go": 19,
-      "C++": 20
+      "C++": 21
     },
     "categories_count": 11
   },
@@ -169,6 +169,18 @@
         "formula_used": "Total unique alphabet adjacent edges required to bridge all differing pairs.",
         "language": "C++",
         "file": "Greedy/2290D_Letters_Down.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292G",
+        "problem_name": "Soft Memories",
+        "title": "Soft Memories",
+        "category": "Greedy / Sortings / Math",
+        "time_complexity": "O(M log M) -> Single sort + O(log M) power-of-two evaluation.",
+        "space_complexity": "O(M) -> Flat static arrays (~2.4 MB), ZERO heap allocation.",
+        "formula_used": "For n = 2^r (r >= 2): (2*a[m] + sum_{j=1}^{r-2} suffix_sum(2^j)) - pref[n/2] - (n - 1)*k",
+        "language": "C++",
+        "file": "Greedy/2292G_Soft_Memories.cpp",
         "has_tests": false
       }
     ],
