@@ -1,5 +1,5 @@
 {
-  "benchmark_timestamp": "2026-12-01T06:48:42.429034+00:00",
+  "benchmark_timestamp": "2026-12-01T06:56:01.794523+00:00",
   "runs_per_solution": 5,
   "total_solutions": 41,
   "results": [
@@ -22,7 +22,7 @@
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },
     {
-      "file": "Game_Theory/2261C_i_know_about_a_million_things.go",
+      "file": "Game_Theory/2261C_I_Know_About_a_Million_Things.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
@@ -94,7 +94,7 @@
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },
     {
-      "file": "Math/2260B_monocarp_and_projects.go",
+      "file": "Math/2260B_Monocarp_and_Projects.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
@@ -124,7 +124,7 @@
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },
     {
-      "file": "Math/2275A_in_search_of_convenience.go",
+      "file": "Math/2275A_In_Search_of_Convenience.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
@@ -196,7 +196,7 @@
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },
     {
-      "file": "Stacks/2275B_did_not_go_to_print.go",
+      "file": "Stacks/2275B_Did_Not_Go_to_Print.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
