@@ -27,6 +27,18 @@ The repository is maintained autonomously and structured strictly by algorithmic
 
 ---
 
+### Automation, Testing & CI/CD (Python)
+
+All competitive programming solutions in this repository are written exclusively in **C++** and **Go**. **Python** appears in the repository language breakdown solely because it powers the internal engineering, verification, and CI/CD infrastructure:
+
+- **`scripts/tester.py`**: Automated compilation and test-case verification runner for C++ and Go solutions.
+- **`scripts/benchmarker.py`**: Execution latency and memory-footprint profiling, logging structured outputs to `benchmarks/results.json`.
+- **`scripts/indexer.py`**: Parses metadata headers across solution directories to auto-generate `index/index.json` and `index/README.md`.
+- **`scripts/cleaner.py`**: Removes build artifacts and temporary binaries from local and CI workspaces.
+- **`.github/workflows/ci.yml` & `requirements.txt`**: Orchestrates continuous integration checks using the Python tooling suite on every push and pull request.
+
+---
+
 ### Snippets
 
 **Fast I/O: Byte-Level Integer Parsing:**
@@ -86,6 +98,35 @@ func evaluateGameState(odds, evens int) bool {
         return false // Player 2 forces a win
     }
     return true // Player 1 forces a win
+}
+```
+
+**Graphs &mdash; Topological Sort & Cycle Detection (Kahn's Algorithm):**
+-   **Formula:** Iteratively removes zero in-degree vertices via a FIFO queue (`indeg[v] == 0`); any vertex retaining `indeg[v] > 0` after traversal belongs to or depends on a directed cycle.
+```go
+// Kahn's topological peeling for DAG ordering and cycle detection; Time: O(V + E), Space: O(V + E)
+func topologicalPeel(n int, adj [][]int, indeg []int) int {
+	queue := make([]int, 0, n)
+	for i := 0; i < n; i++ {
+		if indeg[i] == 0 {
+			queue = append(queue, i)
+		}
+	}
+
+	processed := 0
+	for head := 0; head < len(queue); head++ {
+		u := queue[head]
+		processed++
+		for _, v := range adj[u] {
+			indeg[v]--
+			if indeg[v] == 0 {
+				queue = append(queue, v)
+			}
+		}
+	}
+
+	// Returns count of vertices remaining inside or reachable from directed cycles
+	return n - processed
 }
 ```
 
