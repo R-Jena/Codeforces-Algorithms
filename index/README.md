@@ -18,6 +18,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | [MEX Game](../Game_Theory/2271B_MEX_Game.cpp) | Game Theory / Math | O(N) -> Single frequency pass. | O(N) -> Frequency array storage. | Find smallest M where count[M] < 2k. Alice wins iff count[M] == 2k - 1. |
 | [Alice, Bob and Stones](../Game_Theory/2290E_Alice_Bob_Stones.cpp) | Game Theory / Math | O(N) -> Single pass parity calculation. | O(1) -> Zero memory allocation overhead. | Game is fixed-length. Moves parity depends only on piles where i % (k + 1) == 1. |
 
+## Graphs
+
+| Problem | Category | Time | Space | Formula/Notes |
+|---|---|---|---|---|
+| [Pink-Black](../Graphs/2292F_Pink_Black.go) | Graphs / DSU / Topological Sort | O(N + M) -> Single-pass DSU + Kahn's in-degree peeling on 2N-state graph. | O(N + M) -> Pre-allocated flat int32 arrays (~4.5 MB), zero GC overhead. | Split vertex v into (v, pink) and (v, black); component has alternating closed walk iff state graph has a cycle (indeg > 0 after peeling). |
+
 ## Greedy
 
 | Problem | Category | Time | Space | Formula/Notes |

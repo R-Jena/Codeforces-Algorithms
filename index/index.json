@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T09:49:30.458059+00:00",
+  "generated_at": "2026-12-01T06:39:11.691558+00:00",
   "stats": {
-    "total_solved": 40,
+    "total_solved": 41,
     "by_language": {
-      "Go": 19,
+      "Go": 20,
       "C++": 21
     },
-    "categories_count": 11
+    "categories_count": 12
   },
   "categories": {
     "Binary_Search": [
@@ -83,6 +83,20 @@
         "formula_used": "Game is fixed-length. Moves parity depends only on piles where i % (k + 1) == 1.",
         "language": "C++",
         "file": "Game_Theory/2290E_Alice_Bob_Stones.cpp",
+        "has_tests": false
+      }
+    ],
+    "Graphs": [
+      {
+        "problem_id": "2292F",
+        "problem_name": "Pink-Black",
+        "title": "Pink-Black",
+        "category": "Graphs / DSU / Topological Sort",
+        "time_complexity": "O(N + M) -> Single-pass DSU + Kahn's in-degree peeling on 2N-state graph.",
+        "space_complexity": "O(N + M) -> Pre-allocated flat int32 arrays (~4.5 MB), zero GC overhead.",
+        "formula_used": "Split vertex v into (v, pink) and (v, black); component has alternating closed walk iff state graph has a cycle (indeg > 0 after peeling).",
+        "language": "Go",
+        "file": "Graphs/2292F_Pink_Black.go",
         "has_tests": false
       }
     ],
