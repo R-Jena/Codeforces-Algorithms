@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T06:56:01.841852+00:00",
+  "generated_at": "2026-12-02T05:00:41.736582+00:00",
   "stats": {
-    "total_solved": 41,
+    "total_solved": 42,
     "by_language": {
       "Go": 20,
-      "C++": 21
+      "C++": 22
     },
     "categories_count": 12
   },
@@ -329,6 +329,18 @@
         "formula_used": "pos = b[v] + n + 1 - v; Derived from canceling out L_v in pair counts.",
         "language": "C++",
         "file": "Math/2290F_Value_Counters.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292E",
+        "problem_name": "Blush",
+        "title": "Blush",
+        "category": "Math / Greedy / Convexity",
+        "time_complexity": "O(log(max(a, x))) per test case -> At most 30 iterations, no binary search.",
+        "space_complexity": "O(1) -> Pure register arithmetic with 64KB static fread buffer.",
+        "formula_used": "Split R = q*(k+1) + r into m = k+1 balanced blocks; maximize R with (a-1) + R*x >= m*(2^q - 1) + r*2^q",
+        "language": "C++",
+        "file": "Math/2292E_Blush.cpp",
         "has_tests": false
       }
     ],
