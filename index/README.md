@@ -17,6 +17,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | [I Know About a Million Things](../Game_Theory/2261C_I_Know_About_a_Million_Things.go) | Game Theory | O(N) -> Pure byte-level custom parser. Zero reflection overhead. | O(1) -> Absolute bare-metal. Slices bypassed entirely. | Parity state-space reduction; terminal losing states: (evens == 0 && odds == 3) \|\| (evens == 1 && odds == 1) |
 | [MEX Game](../Game_Theory/2271B_MEX_Game.cpp) | Game Theory / Math | O(N) -> Single frequency pass. | O(N) -> Frequency array storage. | Find smallest M where count[M] < 2k. Alice wins iff count[M] == 2k - 1. |
 | [Alice, Bob and Stones](../Game_Theory/2290E_Alice_Bob_Stones.cpp) | Game Theory / Math | O(N) -> Single pass parity calculation. | O(1) -> Zero memory allocation overhead. | Game is fixed-length. Moves parity depends only on piles where i % (k + 1) == 1. |
+| [Unexpected Precipitation](../Game_Theory/2292D_Unexpected_Precipitation.go) | Game Theory / DP | O(N) -> Single backward minimax pass per test case. | O(N) -> Single pre-allocated int64 diff array (~1.6 MB), zero heap allocations. | dpS = max(diff[i] + dpS, dpA); dpA = min(-diff[i] + dpA, dpS) with diff[i] = x[i] - y[i] |
 
 ## Graphs
 

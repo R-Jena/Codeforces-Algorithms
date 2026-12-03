@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T05:00:41.736582+00:00",
+  "generated_at": "2026-12-03T06:28:25.366967+00:00",
   "stats": {
-    "total_solved": 42,
+    "total_solved": 43,
     "by_language": {
-      "Go": 20,
+      "Go": 21,
       "C++": 22
     },
     "categories_count": 12
@@ -83,6 +83,18 @@
         "formula_used": "Game is fixed-length. Moves parity depends only on piles where i % (k + 1) == 1.",
         "language": "C++",
         "file": "Game_Theory/2290E_Alice_Bob_Stones.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292D",
+        "problem_name": "Unexpected Precipitation",
+        "title": "Unexpected Precipitation",
+        "category": "Game Theory / DP",
+        "time_complexity": "O(N) -> Single backward minimax pass per test case.",
+        "space_complexity": "O(N) -> Single pre-allocated int64 diff array (~1.6 MB), zero heap allocations.",
+        "formula_used": "dpS = max(diff[i] + dpS, dpA); dpA = min(-diff[i] + dpA, dpS) with diff[i] = x[i] - y[i]",
+        "language": "Go",
+        "file": "Game_Theory/2292D_Unexpected_Precipitation.go",
         "has_tests": false
       }
     ],
