@@ -89,6 +89,7 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|---|
 | [Replace and Compress](../Strings/2276B_Replace_and_Compress.go) | Strings | O(N) -> Single pass string scan. Zero actual compression simulations. | O(N) -> To store the string in memory, optimal for 3*10^5 constraints. | String invariance scan: total unique lengths = 1 + canIncrease (if s[i-1]==s[i]==s[i+1]) + canDecrease (if s[i-1]!=s[i]!=s[i+1]) |
 | [Stubborn Pen](../Strings/2290B_Stubborn_Pen.cpp) | Strings / Greedy | O(N) -> Single linear pass over stack buffer. | O(1) -> Fixed 105-byte stack char array, ZERO heap allocation. | switches = (s[0] == 'B') + count(s[i] == s[i - 1]) |
+| [Finding Shapes in the Clouds](../Strings/2292C_Finding_Shapes_in_the_Clouds.cpp) | Strings / Greedy / Math | O(N) -> Single streaming pass over raw input buffer. | O(1) -> Zero string storage, fixed 64KB static fread buffer. | Invariant t[k] = s[k] ^ (k & 1) is preserved on remaining elements; clearable iff (n % 2 == 0) and exists i with s[i] == s[i+1]. |
 
 ## Trees
 

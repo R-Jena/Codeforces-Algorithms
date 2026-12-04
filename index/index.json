@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T06:28:25.366967+00:00",
+  "generated_at": "2026-12-04T05:50:19.736224+00:00",
   "stats": {
-    "total_solved": 43,
+    "total_solved": 44,
     "by_language": {
       "Go": 21,
-      "C++": 22
+      "C++": 23
     },
     "categories_count": 12
   },
@@ -483,6 +483,18 @@
         "formula_used": "switches = (s[0] == 'B') + count(s[i] == s[i - 1])",
         "language": "C++",
         "file": "Strings/2290B_Stubborn_Pen.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292C",
+        "problem_name": "Finding Shapes in the Clouds",
+        "title": "Finding Shapes in the Clouds",
+        "category": "Strings / Greedy / Math",
+        "time_complexity": "O(N) -> Single streaming pass over raw input buffer.",
+        "space_complexity": "O(1) -> Zero string storage, fixed 64KB static fread buffer.",
+        "formula_used": "Invariant t[k] = s[k] ^ (k & 1) is preserved on remaining elements; clearable iff (n % 2 == 0) and exists i with s[i] == s[i+1].",
+        "language": "C++",
+        "file": "Strings/2292C_Finding_Shapes_in_the_Clouds.cpp",
         "has_tests": false
       }
     ],
