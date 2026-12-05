@@ -36,6 +36,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | [Reimu Hakurei and the Youkai](../Greedy/2288C_Reimu_Hakurei_and_the_Youkai.cpp) | Greedy / Sorting / Math | O(N log N) -> Single sort + linear bound evaluation. | O(N) -> Flat static array, ZERO dynamic allocation. | h_i = (a_i - 1) / x + 1; ans = max(0, max_{1 <= i <= n-1}(h_i - i)) |
 | [Problem from Chebarkul](../Greedy/2289B_Problem_from_Chebarkul.cpp) | Greedy / Sliding Window / Implementation | O(N) -> Single streaming pass. | O(1) -> ZERO array storage, pure register variables. | Window size W = n - k + 1; position i is invariant iff a[i .. i+W-1] are all equal. |
 | [Letters Down](../Greedy/2290D_Letters_Down.cpp) | Greedy / Strings | O(N) -> Single pass with interval marking. | O(1) -> 26-element boolean array for the alphabet. | Total unique alphabet adjacent edges required to bridge all differing pairs. |
+| [Grapefruit Juice](../Greedy/2292B_Grapefruit_Juice.go) | Greedy / Sortings | O(N log N) -> Generic pdqsort + early-break k-batch scan (O(N) fast-path for k == 1 or k == n). | O(N) -> Static int32 array (~800 KB), zero heap allocations, GC disabled. | Sort a ascending; greedily replace consecutive k-batches with juice while batch_sum < p. |
 | [Soft Memories](../Greedy/2292G_Soft_Memories.cpp) | Greedy / Sortings / Math | O(M log M) -> Single sort + O(log M) power-of-two evaluation. | O(M) -> Flat static arrays (~2.4 MB), ZERO heap allocation. | For n = 2^r (r >= 2): (2*a[m] + sum_{j=1}^{r-2} suffix_sum(2^j)) - pref[n/2] - (n - 1)*k |
 
 ## Math
