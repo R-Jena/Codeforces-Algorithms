@@ -54,6 +54,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | [Problem from Malinovka](../Math/2289F_Problem_from_Malinovka.cpp) | Math / Number Theory / Graphs | O(N sqrt(N) * density) -> Bit-packed L3-cache-friendly triangle listing. | O(N log N) -> Compressed uint16_t/uint32_t flat arrays (~19 MB). | x=pq*u^2, y=qr*v^2, z=rp*w^2; p=1 folded on-the-fly, p>=2 via single-fetch tag_w[] |
 | [Three Piles](../Math/2290A_Three_Piles.cpp) | Math / Implementation | O(1) -> Direct arithmetic comparison. | O(1) -> Three stack integers, zero allocation. | b - a == 1 && c - b == 1 (given a <= b <= c) |
 | [Value Counters](../Math/2290F_Value_Counters.cpp) | Math / Constructive Algorithms | O(N) -> Single mathematical pass to determine unique positions. | O(N) -> Flat arrays for permutation construction. | pos = b[v] + n + 1 - v; Derived from canceling out L_v in pair counts. |
+| [Picnic for Two](../Math/2292A_Picnic_for_Two.cpp) | Math / Number Theory | O(log l) per test case -> Three Euclidean GCD calls. | O(1) -> Fixed 64KB static fread buffer, zero heap allocation. | ans = l / lcm(gcd(l, a), gcd(l, b)) |
 | [Blush](../Math/2292E_Blush.cpp) | Math / Greedy / Convexity | O(log(max(a, x))) per test case -> At most 30 iterations, no binary search. | O(1) -> Pure register arithmetic with 64KB static fread buffer. | Split R = q*(k+1) + r into m = k+1 balanced blocks; maximize R with (a-1) + R*x >= m*(2^q - 1) + r*2^q |
 
 ## Matrices

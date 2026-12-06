@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T05:28:29.988469+00:00",
+  "generated_at": "2026-12-06T06:23:36.595694+00:00",
   "stats": {
-    "total_solved": 45,
+    "total_solved": 46,
     "by_language": {
       "Go": 22,
-      "C++": 23
+      "C++": 24
     },
     "categories_count": 12
   },
@@ -353,6 +353,18 @@
         "formula_used": "pos = b[v] + n + 1 - v; Derived from canceling out L_v in pair counts.",
         "language": "C++",
         "file": "Math/2290F_Value_Counters.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2292A",
+        "problem_name": "Picnic for Two",
+        "title": "Picnic for Two",
+        "category": "Math / Number Theory",
+        "time_complexity": "O(log l) per test case -> Three Euclidean GCD calls.",
+        "space_complexity": "O(1) -> Fixed 64KB static fread buffer, zero heap allocation.",
+        "formula_used": "ans = l / lcm(gcd(l, a), gcd(l, b))",
+        "language": "C++",
+        "file": "Math/2292A_Picnic_for_Two.cpp",
         "has_tests": false
       },
       {
