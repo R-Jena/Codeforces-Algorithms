@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T05:20:11.032605+00:00",
+  "generated_at": "2026-12-08T07:11:19.309834+00:00",
   "stats": {
-    "total_solved": 47,
+    "total_solved": 48,
     "by_language": {
-      "Go": 22,
+      "Go": 23,
       "C++": 25
     },
     "categories_count": 12
@@ -71,6 +71,18 @@
         "formula_used": "Find smallest M where count[M] < 2k. Alice wins iff count[M] == 2k - 1.",
         "language": "C++",
         "file": "Game_Theory/2271B_MEX_Game.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2287E2",
+        "problem_name": "Marisa Kirisame and the Game (Hard Version)",
+        "title": "Marisa Kirisame and the Game (Hard Version)",
+        "category": "Game Theory (primary) / Suffix DP over value-groups / Sparse Table / Sortings",
+        "time_complexity": "O((N + M) log(N + M)) -> descending sort + O(1)-amortised suffix DP with O(log) sparse-table exit jumps per frame.",
+        "space_complexity": "O(N + M) -> static int32 slabs (groups, prefix walk, 18-level sparse tables, frame memo), zero GC churn.",
+        "formula_used": "Equal top block of size c => 'frame': walk x = sum(own - opp) over value-groups (desc); mover wins on x >= c, loses on x <= -(c+1). At a tied group landing on x == c-1 (mover decides) or x == -c (opponent decides), the decider may cash out into a nested frame of size r in [1, min(p,q)] with the other player moving.",
+        "language": "Go",
+        "file": "Game_Theory/2287E2_Marisa_Kirisame_and_the_Game_Hard.go",
         "has_tests": false
       },
       {
