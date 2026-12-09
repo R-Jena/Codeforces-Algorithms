@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T07:11:19.309834+00:00",
+  "generated_at": "2026-12-09T08:14:10.743896+00:00",
   "stats": {
-    "total_solved": 48,
+    "total_solved": 49,
     "by_language": {
       "Go": 23,
-      "C++": 25
+      "C++": 26
     },
     "categories_count": 12
   },
@@ -581,6 +581,18 @@
         "formula_used": "data[i] = (nu<<32)|nv in forward pass; overwritten by nu*rnv + nv*rnu in backward pass",
         "language": "Go",
         "file": "Trees/2292H_Missed_Call.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294F",
+        "problem_name": "Homecoming",
+        "title": "Homecoming",
+        "category": "Trees / DP / Centroid Decomposition",
+        "time_complexity": "O(N' * K log N') -> Monochromatic contraction + exact 2-state pruning + leaf fast-path + SIMD-friendly DFS knapsack.",
+        "space_complexity": "O(N + max_pruned_NK) -> Tightly packed dynamic arenas and compact uint16/uint8 local metadata.",
+        "formula_used": "Contract c[u]==c[v] components; prune centroid BFS whenever min(rev_cost[v], branch_cost[v]) > k; shrink DFS budget lim strictly per depth.",
+        "language": "C++",
+        "file": "Trees/2294F_Homecoming.cpp",
         "has_tests": false
       }
     ],
