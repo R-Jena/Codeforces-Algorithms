@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T08:14:10.743896+00:00",
+  "generated_at": "2026-12-10T06:56:53.900145+00:00",
   "stats": {
-    "total_solved": 49,
+    "total_solved": 50,
     "by_language": {
-      "Go": 23,
+      "Go": 24,
       "C++": 26
     },
     "categories_count": 12
@@ -71,6 +71,18 @@
         "formula_used": "Find smallest M where count[M] < 2k. Alice wins iff count[M] == 2k - 1.",
         "language": "C++",
         "file": "Game_Theory/2271B_MEX_Game.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2287E1",
+        "problem_name": "Marisa Kirisame and the Game (Easy Version)",
+        "title": "Marisa Kirisame and the Game (Easy Version)",
+        "category": "Game Theory / DP / Sortings",
+        "time_complexity": "O(N * M) worst-case -> Decoupled monotonic threshold DP with active-range shrinking and O(1) top-dominance fast-path.",
+        "space_complexity": "O(N + M) -> Pre-allocated static int32 arrays (~240 KB), in-place DP updates, zero GC overhead.",
+        "formula_used": "g[c][i] = max(f[c-1][i], f[c][i+1]); f[c][i] = min(g[c-1][i], dec(g[c][i], j0)); A wins iff f(A,B)[1]==1, B wins iff g(B,A)[1]==1.",
+        "language": "Go",
+        "file": "Game_Theory/2287E1_Marisa_Kirisame_and_the_Game_Easy.go",
         "has_tests": false
       },
       {
