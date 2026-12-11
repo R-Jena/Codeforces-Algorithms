@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T06:56:53.900145+00:00",
+  "generated_at": "2026-12-11T06:40:12.616829+00:00",
   "stats": {
-    "total_solved": 50,
+    "total_solved": 51,
     "by_language": {
       "Go": 24,
-      "C++": 26
+      "C++": 27
     },
     "categories_count": 12
   },
@@ -531,6 +531,18 @@
         "formula_used": "String invariance scan: total unique lengths = 1 + canIncrease (if s[i-1]==s[i]==s[i+1]) + canDecrease (if s[i-1]!=s[i]!=s[i+1])",
         "language": "Go",
         "file": "Strings/2276B_Replace_and_Compress.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2287D",
+        "problem_name": "Patchouli Knowledge and the String",
+        "title": "Patchouli Knowledge and the String",
+        "category": "Strings / Binary Search / FFT / Hashing",
+        "time_complexity": "O(N log^2 N) -> Direct bucket-refinement fast-path + Radix-4 Montgomery DIF/DIT NTT + 1-pass stamped hash table.",
+        "space_complexity": "O(N) -> Compact static buffers (~5.2 MB), 240-byte per-block NTT twiddles, zero heap allocations.",
+        "formula_used": "Refine equivalence buckets up to budget; binary search remaining L in [r_done, n-1] via Montgomery Radix-4 NTT convolution.",
+        "language": "C++",
+        "file": "Strings/2287D_Patchouli_Knowledge_and_the_String.cpp",
         "has_tests": false
       },
       {
