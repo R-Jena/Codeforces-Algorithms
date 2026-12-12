@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-11T06:40:12.568403+00:00",
+  "benchmark_timestamp": "2026-12-12T05:32:40.099635+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 51,
+  "total_solutions": 52,
   "results": [
     {
       "file": "Binary_Search/2290G1_Lakeside_Trail_Easy.cpp",
@@ -155,6 +155,12 @@
     },
     {
       "file": "Math/2276A_Perfect_Sandwiches.go",
+      "language": "Go",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Math/2287C_Cirno_and_the_Math_Problem.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"

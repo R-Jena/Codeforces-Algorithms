@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T06:40:12.616829+00:00",
+  "generated_at": "2026-12-12T05:32:40.139790+00:00",
   "stats": {
-    "total_solved": 51,
+    "total_solved": 52,
     "by_language": {
-      "Go": 24,
+      "Go": 25,
       "C++": 27
     },
     "categories_count": 12
@@ -329,6 +329,18 @@
         "formula_used": "min(b, a - b) if a > b else -1",
         "language": "Go",
         "file": "Math/2276A_Perfect_Sandwiches.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2287C",
+        "problem_name": "Cirno and the Math Problem",
+        "title": "Cirno and the Math Problem",
+        "category": "Math / Number Theory / DP / Bitsets",
+        "time_complexity": "O((M^2 log M) / 64) -> Cache-blocked 2048-bit windowed Mobius DP over F2[z] with sorted CSR early-exit.",
+        "space_complexity": "O(M * W / 64) -> ~6 MB static BSS (L3-cache resident squarefree table), zero heap allocations, GC disabled.",
+        "formula_used": "P_x(z) = z ^ (z * XOR_{d|x, d squarefree} S_d(z)) mod 2; propagate single carry bit across 2048-bit degree chunks.",
+        "language": "Go",
+        "file": "Math/2287C_Cirno_and_the_Math_Problem.go",
         "has_tests": false
       },
       {
