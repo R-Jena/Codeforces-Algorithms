@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T05:32:40.139790+00:00",
+  "generated_at": "2026-12-13T06:38:20.159969+00:00",
   "stats": {
-    "total_solved": 52,
+    "total_solved": 53,
     "by_language": {
-      "Go": 25,
+      "Go": 26,
       "C++": 27
     },
     "categories_count": 12
@@ -329,6 +329,18 @@
         "formula_used": "min(b, a - b) if a > b else -1",
         "language": "Go",
         "file": "Math/2276A_Perfect_Sandwiches.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2283A",
+        "problem_name": "Numbers on the Board",
+        "title": "Numbers on the Board",
+        "category": "Math / Greedy",
+        "time_complexity": "O(1) per test case -> Closed-form subset-sum root collapse.",
+        "space_complexity": "O(1) -> Fixed 64KB static I/O buffers, zero heap allocations, GC disabled.",
+        "formula_used": "If l > 0 or r < 0: ans = r - l; else (l <= 0 <= r): ans = max(0, |l + r| - 1).",
+        "language": "Go",
+        "file": "Math/2283A_Numbers_on_the_Board.go",
         "has_tests": false
       },
       {
