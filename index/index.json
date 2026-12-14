@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T06:38:20.159969+00:00",
+  "generated_at": "2026-12-14T05:16:10.313543+00:00",
   "stats": {
-    "total_solved": 53,
+    "total_solved": 54,
     "by_language": {
-      "Go": 26,
+      "Go": 27,
       "C++": 27
     },
     "categories_count": 12
@@ -341,6 +341,18 @@
         "formula_used": "If l > 0 or r < 0: ans = r - l; else (l <= 0 <= r): ans = max(0, |l + r| - 1).",
         "language": "Go",
         "file": "Math/2283A_Numbers_on_the_Board.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2283B",
+        "problem_name": "Rhythmic String",
+        "title": "Rhythmic String",
+        "category": "Math / Number Theory",
+        "time_complexity": "O(N log N + N^2) worst-case -> Compressed uint32 values with 2*val[i] pointer jump and dominated-multiple pruning.",
+        "space_complexity": "O(N)",
+        "formula_used": "Compress sorted array into (val, freq); skip dominated multiples and values > maxVal/2; ans = n - best.",
+        "language": "Go",
+        "file": "Math/2283B_Rhythmic_String.go",
         "has_tests": false
       },
       {
