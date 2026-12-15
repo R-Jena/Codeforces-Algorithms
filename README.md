@@ -88,6 +88,35 @@ long long binarySearchTarget(long long low, long long high) {
 }
 ```
 
+**Bit Manipulation &mdash; Prefix XOR & Power-of-Two Cascade:**
+-   **Formula:** Resolves prefix XOR in `O(1)` via modulo-4 periodicity (`n`, `1`, `n + 1`, `0`) and locks target bits top-down by toggling `2^j` via `x ^= (1 << j) | (1 << (j + 1))`.
+```go
+// Computes prefix XOR [1..n] in O(1) and locks target bits top-down via power-of-two cascade; Time: O(log N), Space: O(1)
+func buildXorCascadeMask(n int) int {
+	var x int
+	switch n & 3 {
+	case 0:
+		x = n
+	case 1:
+		x = 1
+	case 2:
+		x = n + 1
+	default:
+		x = 0
+	}
+
+	p := bits.Len(uint(n)) - 1
+	mask := 0
+	for j := p; j >= 0; j-- {
+		if (x>>(j+1))&1 == 0 {
+			mask |= 1 << j
+			x ^= (1 << j) | (1 << (j + 1))
+		}
+	}
+	return mask
+}
+```
+
 **Game Theory: Parity State Evaluation:**
 -   **Formula:** Determines terminal states symmetrically via component object parity rather than sequence configuration.
 ```go
