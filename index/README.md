@@ -9,6 +9,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | [Lakeside Trail (Easy Version)](../Binary_Search/2290G1_Lakeside_Trail_Easy.cpp) | Binary Search / Math | O(N^2 log(10^9)) -> Global bounding over circular distances inside BS. | O(N) -> Array storage only, zero DP matrix overhead. | req_h[i] = max_{j}(h[j] - dist(i, j) * S) |
 | [Lakeside Trail (Hard Version)](../Binary_Search/2290G2_Lakeside_Trail_Hard.cpp) | Binary Search / Dynamic Programming | O(N log(MAX_H)) -> Binary Search with O(N) circular DP propagation. | O(N) -> Flat static arrays, ZERO dynamic allocation. | req[curr] = max(req[curr], req[neighbor] - S) via 2-pass zero-modulo propagation |
 
+## Bit Manipulation
+
+| Problem | Category | Time | Space | Formula/Notes |
+|---|---|---|---|---|
+| [Big XOR Prblm](../Bit_Manipulation/2283C_Big_XOR_Prblm.go) | Bit Manipulation / Constructive Algorithms | O(N) -> O(log N) bitmask construction + O(N) output. | O(1) -> Zero slice allocations, decisions packed into a single bitmask. | Target bits [1..p+1] = 1 (m >= 2k = 2^(p+2) - 2); greedily toggle 2^j from j = p down to 0 whenever bit (j + 1) of XOR is 0. |
+
 ## Game Theory
 
 | Problem | Category | Time | Space | Formula/Notes |

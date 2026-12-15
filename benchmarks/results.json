@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-14T05:16:10.245355+00:00",
+  "benchmark_timestamp": "2026-12-15T07:16:02.387571+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 54,
+  "total_solutions": 55,
   "results": [
     {
       "file": "Binary_Search/2290G1_Lakeside_Trail_Easy.cpp",
@@ -12,6 +12,12 @@
     {
       "file": "Binary_Search/2290G2_Lakeside_Trail_Hard.cpp",
       "language": "C++",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Bit_Manipulation/2283C_Big_XOR_Prblm.go",
+      "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     },
