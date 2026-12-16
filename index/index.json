@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T08:01:52.400659+00:00",
+  "generated_at": "2026-12-16T06:56:39.959705+00:00",
   "stats": {
-    "total_solved": 55,
+    "total_solved": 56,
     "by_language": {
-      "Go": 28,
+      "Go": 29,
       "C++": 27
     },
     "categories_count": 13
@@ -367,6 +367,18 @@
         "formula_used": "Compress sorted array into (val, freq); skip dominated multiples and values > maxVal/2; ans = n - best.",
         "language": "Go",
         "file": "Math/2283B_Rhythmic_String.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2285A",
+        "problem_name": "Composite Permutation",
+        "title": "Composite Permutation",
+        "category": "Math / Constructive Algorithms",
+        "time_complexity": "O(N) per test case",
+        "space_complexity": "O(1)",
+        "formula_used": "No solution for n <= 3; for n >= 4, swap 1 and 4 in the identity permutation (p[1]=4, p[4]=1, p[i]=i).",
+        "language": "Go",
+        "file": "Math/2285A_Composite_Permutation.go",
         "has_tests": false
       },
       {
