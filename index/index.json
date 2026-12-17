@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T06:56:39.959705+00:00",
+  "generated_at": "2026-12-17T06:57:48.791662+00:00",
   "stats": {
-    "total_solved": 56,
+    "total_solved": 57,
     "by_language": {
-      "Go": 29,
+      "Go": 30,
       "C++": 27
     },
     "categories_count": 13
@@ -593,6 +593,18 @@
         "formula_used": "String invariance scan: total unique lengths = 1 + canIncrease (if s[i-1]==s[i]==s[i+1]) + canDecrease (if s[i-1]!=s[i]!=s[i+1])",
         "language": "Go",
         "file": "Strings/2276B_Replace_and_Compress.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2285B",
+        "problem_name": "Diverse String",
+        "title": "Diverse String",
+        "category": "Strings / Greedy / Math",
+        "time_complexity": "O(N) per test case",
+        "space_complexity": "O(N)",
+        "formula_used": "diversity(s) = 1 + a*(a+1)/2 + b*(b+1)/2 where a = min(n, max(c0, c1) + k) and b = n - a.",
+        "language": "Go",
+        "file": "Strings/2285B_Diverse_String.go",
         "has_tests": false
       },
       {
