@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T06:57:48.791662+00:00",
+  "generated_at": "2026-12-18T14:05:09.446778+00:00",
   "stats": {
-    "total_solved": 57,
+    "total_solved": 58,
     "by_language": {
-      "Go": 30,
+      "Go": 31,
       "C++": 27
     },
     "categories_count": 13
@@ -717,6 +717,18 @@
         "formula_used": "cost = 1 if one char is c, cost = 2 if neither is c for non-matching pairs",
         "language": "C++",
         "file": "Two_Pointers/2267A_Turn_Into_a_Palindrome.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2287B",
+        "problem_name": "Satori Komeiji and the Metro",
+        "title": "Satori Komeiji and the Metro",
+        "category": "Two Pointers / Prefix Sum / Greedy",
+        "time_complexity": "O(N) per test case",
+        "space_complexity": "O(N)",
+        "formula_used": "One train stops everywhere; skip contiguous [i+1..j] on the second train to minimize max(M - P[i], P[j], M + P[i] - P[j]) via two pointers.",
+        "language": "Go",
+        "file": "Two_Pointers/2287B_Satori_Komeiji_and_the_Metro.go",
         "has_tests": false
       }
     ]

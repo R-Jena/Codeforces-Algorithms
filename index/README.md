@@ -123,4 +123,5 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|---|
 | [Rumb Needs a Hand](../Two_Pointers/2264A_Rumb_Needs_a_Hand.go) | Two Pointers | O(N) -> Single inward pass using two pointers. | O(N) -> Array storage, O(1) auxiliary space. | Symmetric matching for misplaced elements: p[left] == right && p[right] == left |
 | [Turn Into a Palindrome](../Two_Pointers/2267A_Turn_Into_a_Palindrome.cpp) | Two Pointers / Strings | O(N) -> Single inward pass. | O(1) -> In-place character checking. | cost = 1 if one char is c, cost = 2 if neither is c for non-matching pairs |
+| [Satori Komeiji and the Metro](../Two_Pointers/2287B_Satori_Komeiji_and_the_Metro.go) | Two Pointers / Prefix Sum / Greedy | O(N) per test case | O(N) | One train stops everywhere; skip contiguous [i+1..j] on the second train to minimize max(M - P[i], P[j], M + P[i] - P[j]) via two pointers. |
 

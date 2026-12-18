@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-17T06:57:48.723835+00:00",
+  "benchmark_timestamp": "2026-12-18T14:05:09.381527+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 57,
+  "total_solutions": 58,
   "results": [
     {
       "file": "Binary_Search/2290G1_Lakeside_Trail_Easy.cpp",
@@ -342,6 +342,12 @@
     {
       "file": "Two_Pointers/2267A_Turn_Into_a_Palindrome.cpp",
       "language": "C++",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Two_Pointers/2287B_Satori_Komeiji_and_the_Metro.go",
+      "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
     }
