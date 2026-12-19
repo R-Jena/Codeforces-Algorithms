@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-18T14:05:09.381527+00:00",
+  "benchmark_timestamp": "2026-12-19T05:13:49.328949+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 58,
+  "total_solutions": 59,
   "results": [
     {
       "file": "Binary_Search/2290G1_Lakeside_Trail_Easy.cpp",
@@ -179,6 +179,12 @@
     },
     {
       "file": "Math/2285A_Composite_Permutation.go",
+      "language": "Go",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Math/2285C_Max_Substitution.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"

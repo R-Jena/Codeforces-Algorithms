@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T14:05:09.446778+00:00",
+  "generated_at": "2026-12-19T05:13:49.370364+00:00",
   "stats": {
-    "total_solved": 58,
+    "total_solved": 59,
     "by_language": {
-      "Go": 31,
+      "Go": 32,
       "C++": 27
     },
     "categories_count": 13
@@ -379,6 +379,18 @@
         "formula_used": "No solution for n <= 3; for n >= 4, swap 1 and 4 in the identity permutation (p[1]=4, p[4]=1, p[i]=i).",
         "language": "Go",
         "file": "Math/2285A_Composite_Permutation.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2285C",
+        "problem_name": "Max Substitution",
+        "title": "Max Substitution",
+        "category": "Math / Combinatorics / Sorting",
+        "time_complexity": "O(N log N) per test case",
+        "space_complexity": "O(N)",
+        "formula_used": "Sort descending; ans = 1 + sum((a[k-1] - 1)^k) mod (10^9 + 7) over the strictly decreasing prefix where a[k-1] > a[k].",
+        "language": "Go",
+        "file": "Math/2285C_Max_Substitution.go",
         "has_tests": false
       },
       {
