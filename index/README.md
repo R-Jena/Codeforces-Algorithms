@@ -31,6 +31,7 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
+| [Mooclear Reactor 3](../Graphs/2285F_Mooclear_Reactor_3.go) | Graphs / DSU / Data Structures | O((N + M) + Q * (B + M/(64*B))) -> Heavy-Light (B=96) with lazy bitsets, partitioned Light-only CSR, and symmetric Heavy checks. | O(N + M) -> Reused flat int32 CSR/DSU arrays and bounded lazy bitset pools (~15 MB peak, zero GC pointer scans). | Partition Light CSR into [Heavy \| Light] neighbors; allocate adjHeavy bitset only for sz >= max(16, W/2) with hDegSum > 0, and inHeavy only for hSz > W. |
 | [Pink-Black](../Graphs/2292F_Pink_Black.go) | Graphs / DSU / Topological Sort | O(N + M) -> Single-pass DSU + Kahn's in-degree peeling on 2N-state graph. | O(N + M) -> Pre-allocated flat int32 arrays (~4.5 MB), zero GC overhead. | Split vertex v into (v, pink) and (v, black); component has alternating closed walk iff state graph has a cycle (indeg > 0 after peeling). |
 
 ## Greedy

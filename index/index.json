@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T05:13:49.370364+00:00",
+  "generated_at": "2026-12-20T06:49:22.348921+00:00",
   "stats": {
-    "total_solved": 59,
+    "total_solved": 60,
     "by_language": {
-      "Go": 32,
+      "Go": 33,
       "C++": 27
     },
     "categories_count": 13
@@ -137,6 +137,18 @@
       }
     ],
     "Graphs": [
+      {
+        "problem_id": "2285F",
+        "problem_name": "Mooclear Reactor 3",
+        "title": "Mooclear Reactor 3",
+        "category": "Graphs / DSU / Data Structures",
+        "time_complexity": "O((N + M) + Q * (B + M/(64*B))) -> Heavy-Light (B=96) with lazy bitsets, partitioned Light-only CSR, and symmetric Heavy checks.",
+        "space_complexity": "O(N + M) -> Reused flat int32 CSR/DSU arrays and bounded lazy bitset pools (~15 MB peak, zero GC pointer scans).",
+        "formula_used": "Partition Light CSR into [Heavy | Light] neighbors; allocate adjHeavy bitset only for sz >= max(16, W/2) with hDegSum > 0, and inHeavy only for hSz > W.",
+        "language": "Go",
+        "file": "Graphs/2285F_Mooclear_Reactor_3.go",
+        "has_tests": false
+      },
       {
         "problem_id": "2292F",
         "problem_name": "Pink-Black",
