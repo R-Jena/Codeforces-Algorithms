@@ -6,6 +6,7 @@ Automated problem index categorized by algorithmic taxonomy.
 
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
+| [Reverse Partition](../Binary_Search/2285D_Reverse_Partition.cpp) | Binary Search / Combinatorics / Prefix Sum | O((N + Q) log N) -> Bit-packed 64-bit sorted half-prefixes with lazy factorials and buffered I/O. | O(N) -> In-place half-diff reuse and 8-byte packed keys (~2.8 MB peak), zero heap allocations. | D[k] = sum_{j=1..k}(a[j] - a[n+1-j]) satisfies D[k] = D[n-k]; pack valid \|D[k]\| <= 1e9 into uint64_t ((D[k]+1e9)<<20 \| k) and binary search [l, n/2]. |
 | [Lakeside Trail (Easy Version)](../Binary_Search/2290G1_Lakeside_Trail_Easy.cpp) | Binary Search / Math | O(N^2 log(10^9)) -> Global bounding over circular distances inside BS. | O(N) -> Array storage only, zero DP matrix overhead. | req_h[i] = max_{j}(h[j] - dist(i, j) * S) |
 | [Lakeside Trail (Hard Version)](../Binary_Search/2290G2_Lakeside_Trail_Hard.cpp) | Binary Search / Dynamic Programming | O(N log(MAX_H)) -> Binary Search with O(N) circular DP propagation. | O(N) -> Flat static arrays, ZERO dynamic allocation. | req[curr] = max(req[curr], req[neighbor] - S) via 2-pass zero-modulo propagation |
 
