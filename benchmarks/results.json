@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-21T14:36:50.691144+00:00",
+  "benchmark_timestamp": "2026-12-22T07:30:19.913991+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 61,
+  "total_solutions": 62,
   "results": [
     {
       "file": "Binary_Search/2285D_Reverse_Partition.cpp",
@@ -359,6 +359,12 @@
     },
     {
       "file": "Two_Pointers/2267A_Turn_Into_a_Palindrome.cpp",
+      "language": "C++",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Two_Pointers/2285E_Arithmetic_Subarray.cpp",
       "language": "C++",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
