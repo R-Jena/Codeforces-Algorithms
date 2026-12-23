@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T07:30:19.983409+00:00",
+  "generated_at": "2026-12-23T05:25:30.167746+00:00",
   "stats": {
-    "total_solved": 62,
+    "total_solved": 63,
     "by_language": {
-      "Go": 33,
+      "Go": 34,
       "C++": 29
     },
     "categories_count": 13
@@ -677,6 +677,18 @@
         "formula_used": "Invariant t[k] = s[k] ^ (k & 1) is preserved on remaining elements; clearable iff (n % 2 == 0) and exists i with s[i] == s[i+1].",
         "language": "C++",
         "file": "Strings/2292C_Finding_Shapes_in_the_Clouds.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2293A",
+        "problem_name": "Sticky Key",
+        "title": "Sticky Key",
+        "category": "Strings",
+        "time_complexity": "O(N) per test case",
+        "space_complexity": "O(1) auxiliary",
+        "formula_used": "Count maximal contiguous runs of length >= 2 (indices i >= 1 where s[i] == s[i-1] and (i == 1 || s[i-1] != s[i-2])).",
+        "language": "Go",
+        "file": "Strings/2293A_Sticky_Key.go",
         "has_tests": false
       }
     ],

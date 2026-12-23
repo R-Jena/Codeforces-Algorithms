@@ -110,6 +110,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | [Patchouli Knowledge and the String](../Strings/2287D_Patchouli_Knowledge_and_the_String.cpp) | Strings / Binary Search / FFT / Hashing | O(N log^2 N) -> Direct bucket-refinement fast-path + Radix-4 Montgomery DIF/DIT NTT + 1-pass stamped hash table. | O(N) -> Compact static buffers (~5.2 MB), 240-byte per-block NTT twiddles, zero heap allocations. | Refine equivalence buckets up to budget; binary search remaining L in [r_done, n-1] via Montgomery Radix-4 NTT convolution. |
 | [Stubborn Pen](../Strings/2290B_Stubborn_Pen.cpp) | Strings / Greedy | O(N) -> Single linear pass over stack buffer. | O(1) -> Fixed 105-byte stack char array, ZERO heap allocation. | switches = (s[0] == 'B') + count(s[i] == s[i - 1]) |
 | [Finding Shapes in the Clouds](../Strings/2292C_Finding_Shapes_in_the_Clouds.cpp) | Strings / Greedy / Math | O(N) -> Single streaming pass over raw input buffer. | O(1) -> Zero string storage, fixed 64KB static fread buffer. | Invariant t[k] = s[k] ^ (k & 1) is preserved on remaining elements; clearable iff (n % 2 == 0) and exists i with s[i] == s[i+1]. |
+| [Sticky Key](../Strings/2293A_Sticky_Key.go) | Strings | O(N) per test case | O(1) auxiliary | Count maximal contiguous runs of length >= 2 (indices i >= 1 where s[i] == s[i-1] and (i == 1 \|\| s[i-1] != s[i-2])). |
 
 ## Trees
 
