@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T05:25:30.167746+00:00",
+  "generated_at": "2026-12-24T06:34:48.735768+00:00",
   "stats": {
-    "total_solved": 63,
+    "total_solved": 64,
     "by_language": {
-      "Go": 34,
+      "Go": 35,
       "C++": 29
     },
     "categories_count": 13
@@ -59,6 +59,18 @@
         "formula_used": "Target bits [1..p+1] = 1 (m >= 2k = 2^(p+2) - 2); greedily toggle 2^j from j = p down to 0 whenever bit (j + 1) of XOR is 0.",
         "language": "Go",
         "file": "Bit_Manipulation/2283C_Big_XOR_Prblm.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2293B",
+        "problem_name": "Divisibility and XOR",
+        "title": "Divisibility and XOR",
+        "category": "Bit Manipulation / Constructive Algorithms",
+        "time_complexity": "O(N) per test case",
+        "space_complexity": "O(1) auxiliary",
+        "formula_used": "Exists iff k <= n + 1; output [1, 3, 6, 12, ..., 3 * 2^(n-1)] of length n + 1 with telescoping XOR = 2^n.",
+        "language": "Go",
+        "file": "Bit_Manipulation/2293B_Divisibility_and_XOR.go",
         "has_tests": false
       }
     ],

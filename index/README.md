@@ -15,6 +15,7 @@ Automated problem index categorized by algorithmic taxonomy.
 | Problem | Category | Time | Space | Formula/Notes |
 |---|---|---|---|---|
 | [Big XOR Prblm](../Bit_Manipulation/2283C_Big_XOR_Prblm.go) | Bit Manipulation / Constructive Algorithms | O(N) -> O(log N) bitmask construction + O(N) output. | O(1) -> Zero slice allocations, decisions packed into a single bitmask. | Target bits [1..p+1] = 1 (m >= 2k = 2^(p+2) - 2); greedily toggle 2^j from j = p down to 0 whenever bit (j + 1) of XOR is 0. |
+| [Divisibility and XOR](../Bit_Manipulation/2293B_Divisibility_and_XOR.go) | Bit Manipulation / Constructive Algorithms | O(N) per test case | O(1) auxiliary | Exists iff k <= n + 1; output [1, 3, 6, 12, ..., 3 * 2^(n-1)] of length n + 1 with telescoping XOR = 2^n. |
 
 ## Game Theory
 

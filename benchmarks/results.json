@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-23T05:25:30.095431+00:00",
+  "benchmark_timestamp": "2026-12-24T06:34:48.691243+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 63,
+  "total_solutions": 64,
   "results": [
     {
       "file": "Binary_Search/2285D_Reverse_Partition.cpp",
@@ -23,6 +23,12 @@
     },
     {
       "file": "Bit_Manipulation/2283C_Big_XOR_Prblm.go",
+      "language": "Go",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Bit_Manipulation/2293B_Divisibility_and_XOR.go",
       "language": "Go",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
