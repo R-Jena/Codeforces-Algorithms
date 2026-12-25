@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T06:34:48.735768+00:00",
+  "generated_at": "2026-12-25T09:07:06.068871+00:00",
   "stats": {
-    "total_solved": 64,
+    "total_solved": 65,
     "by_language": {
-      "Go": 35,
+      "Go": 36,
       "C++": 29
     },
     "categories_count": 13
@@ -739,6 +739,18 @@
         "formula_used": "data[i] = (nu<<32)|nv in forward pass; overwritten by nu*rnv + nv*rnu in backward pass",
         "language": "Go",
         "file": "Trees/2292H_Missed_Call.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294E",
+        "problem_name": "Magnetic",
+        "title": "Magnetic",
+        "category": "Trees / Shortest Paths / Greedy",
+        "time_complexity": "O(N) -> Static int32 CSR construction with 2 BFS passes when dist(a,b) is even, 3 BFS passes when odd.",
+        "space_complexity": "O(N) -> Zero-allocation static int32 arrays (~7.2 MB BSS) with in-place array reuse and 64 KB raw I/O buffers.",
+        "formula_used": "1-indexed distances (0 = unvisited) for memclr resets. Even dist(a,b): min_{deg(x)!=2} max(dA, dB) - 1. Odd dist(a,b): min over deg(x)==1 of max(dA, dB) - 1 and deg(x)>=3 of min(max(dA + 2*mLA - 1, dB), max(dB + 2*mLB - 1, dA)) - 1.",
+        "language": "Go",
+        "file": "Trees/2294E_Magnetic.go",
         "has_tests": false
       },
       {
