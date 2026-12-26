@@ -16,6 +16,7 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|---|
 | [Big XOR Prblm](../Bit_Manipulation/2283C_Big_XOR_Prblm.go) | Bit Manipulation / Constructive Algorithms | O(N) -> O(log N) bitmask construction + O(N) output. | O(1) -> Zero slice allocations, decisions packed into a single bitmask. | Target bits [1..p+1] = 1 (m >= 2k = 2^(p+2) - 2); greedily toggle 2^j from j = p down to 0 whenever bit (j + 1) of XOR is 0. |
 | [Divisibility and XOR](../Bit_Manipulation/2293B_Divisibility_and_XOR.go) | Bit Manipulation / Constructive Algorithms | O(N) per test case | O(1) auxiliary | Exists iff k <= n + 1; output [1, 3, 6, 12, ..., 3 * 2^(n-1)] of length n + 1 with telescoping XOR = 2^n. |
+| [Drama](../Bit_Manipulation/2294D_Drama.cpp) | Bit Manipulation / Bitmask DP / Greedy | O(N + B * 2^B) -> Linear frequency counting over [0, 127] with 6-bit SWAR maximal-mask pruning and subset DP per pivot bit. | O(2^B) -> Stack-resident 128-entry frequency table, 64-byte DP array, and 64 KB raw I/O buffers. | b_i = P_i - S_i is non-decreasing, so max positive indices = n - min \|A\| with OR(A) > OR(B). Pivot on highest differing bit p in U: place all M_p = {x : bit p in x} in A, then minimally cover req = (U & ~OR(M_p)) >> (p + 1) from remaining elements. |
 
 ## Game Theory
 

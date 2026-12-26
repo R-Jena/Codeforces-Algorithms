@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T09:07:06.068871+00:00",
+  "generated_at": "2026-12-26T05:27:29.341023+00:00",
   "stats": {
-    "total_solved": 65,
+    "total_solved": 66,
     "by_language": {
       "Go": 36,
-      "C++": 29
+      "C++": 30
     },
     "categories_count": 13
   },
@@ -71,6 +71,18 @@
         "formula_used": "Exists iff k <= n + 1; output [1, 3, 6, 12, ..., 3 * 2^(n-1)] of length n + 1 with telescoping XOR = 2^n.",
         "language": "Go",
         "file": "Bit_Manipulation/2293B_Divisibility_and_XOR.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294D",
+        "problem_name": "Drama",
+        "title": "Drama",
+        "category": "Bit Manipulation / Bitmask DP / Greedy",
+        "time_complexity": "O(N + B * 2^B) -> Linear frequency counting over [0, 127] with 6-bit SWAR maximal-mask pruning and subset DP per pivot bit.",
+        "space_complexity": "O(2^B) -> Stack-resident 128-entry frequency table, 64-byte DP array, and 64 KB raw I/O buffers.",
+        "formula_used": "b_i = P_i - S_i is non-decreasing, so max positive indices = n - min |A| with OR(A) > OR(B). Pivot on highest differing bit p in U: place all M_p = {x : bit p in x} in A, then minimally cover req = (U & ~OR(M_p)) >> (p + 1) from remaining elements.",
+        "language": "C++",
+        "file": "Bit_Manipulation/2294D_Drama.cpp",
         "has_tests": false
       }
     ],
