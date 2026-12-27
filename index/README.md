@@ -87,6 +87,7 @@ Automated problem index categorized by algorithmic taxonomy.
 |---|---|---|---|---|
 | [Subarrays](../Prefix_Sum/2276C_Subarrays.go) | Prefix Sum / Math | O(N) -> Single pass with delayed mapping. | O(N) -> Array allocations for prefixes and tracking counts. | prefix_sum[r] % k == prefix_sum[l-1] % k with a sliding delayed map (delay = k) |
 | [Problem from Yuzhnouralsk](../Prefix_Sum/2289D_Problem_from_Yuzhnouralsk.cpp) | Prefix Sum / Divide and Conquer / Math | O(N log N) -> Flat-array Merge Sort inversion count. | O(N) -> Two static long long arrays (~3.2 MB), ZERO heap allocation. | Op at i swaps P[i-1] and P[i]. Valid iff all P[k] >= 0; min ops = inversions(P[1..n]). |
+| [Double Split Experiment](../Prefix_Sum/2294C_Double_Split_Experiment.go) | Prefix Sum / Math / Hashing | O(N) -> Single-pass prefix sum construction and divisor-filtered sweep with O(1) versioned hash table resets. | O(N) -> Zero-allocation static int32 prefix array (~800 KB) and 16384-slot open-addressing hash table (~192 KB) with 64 KB raw I/O buffers. | P_i * (S - P_j) = P_j - P_i rearranges to (P_i + 1) * (T - P_j) = T where T = S + 1. If T == 0: count pairs (i < j) with P_i == -1 or P_j == 0; else count divisor pairs via static hash table. |
 
 ## Sorting
 

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T05:27:29.341023+00:00",
+  "generated_at": "2026-12-27T07:18:10.186541+00:00",
   "stats": {
-    "total_solved": 66,
+    "total_solved": 67,
     "by_language": {
-      "Go": 36,
+      "Go": 37,
       "C++": 30
     },
     "categories_count": 13
@@ -575,6 +575,18 @@
         "formula_used": "Op at i swaps P[i-1] and P[i]. Valid iff all P[k] >= 0; min ops = inversions(P[1..n]).",
         "language": "C++",
         "file": "Prefix_Sum/2289D_Problem_from_Yuzhnouralsk.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294C",
+        "problem_name": "Double Split Experiment",
+        "title": "Double Split Experiment",
+        "category": "Prefix Sum / Math / Hashing",
+        "time_complexity": "O(N) -> Single-pass prefix sum construction and divisor-filtered sweep with O(1) versioned hash table resets.",
+        "space_complexity": "O(N) -> Zero-allocation static int32 prefix array (~800 KB) and 16384-slot open-addressing hash table (~192 KB) with 64 KB raw I/O buffers.",
+        "formula_used": "P_i * (S - P_j) = P_j - P_i rearranges to (P_i + 1) * (T - P_j) = T where T = S + 1. If T == 0: count pairs (i < j) with P_i == -1 or P_j == 0; else count divisor pairs via static hash table.",
+        "language": "Go",
+        "file": "Prefix_Sum/2294C_Double_Split_Experiment.go",
         "has_tests": false
       }
     ],
