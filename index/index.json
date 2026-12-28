@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T07:18:10.186541+00:00",
+  "generated_at": "2026-12-28T05:32:46.431847+00:00",
   "stats": {
-    "total_solved": 67,
+    "total_solved": 68,
     "by_language": {
       "Go": 37,
-      "C++": 30
+      "C++": 31
     },
     "categories_count": 13
   },
@@ -535,6 +535,18 @@
         "formula_used": "Split R = q*(k+1) + r into m = k+1 balanced blocks; maximize R with (a-1) + R*x >= m*(2^q - 1) + r*2^q",
         "language": "C++",
         "file": "Math/2292E_Blush.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294B",
+        "problem_name": "Koshary II",
+        "title": "Koshary II",
+        "category": "Math / Constructive Algorithms",
+        "time_complexity": "O(1) -> Constant-time closed-form range validation per test case.",
+        "space_complexity": "O(1) -> Zero dynamic allocations with 64 KB raw I/O buffers.",
+        "formula_used": "No adjacent equal steps exist iff max(c_1, c_2, c_3) <= ceil(k/2). Every integer sum in [L, R] is achievable where L = k + floor(k/2) (alternating 1,2) and R = 2k + floor((k+1)/2) (alternating 3,2).",
+        "language": "C++",
+        "file": "Math/2294B_Koshary_II.cpp",
         "has_tests": false
       }
     ],

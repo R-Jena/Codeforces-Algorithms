@@ -1,7 +1,7 @@
 {
-  "benchmark_timestamp": "2026-12-27T07:18:10.125941+00:00",
+  "benchmark_timestamp": "2026-12-28T05:32:46.391287+00:00",
   "runs_per_solution": 5,
-  "total_solutions": 67,
+  "total_solutions": 68,
   "results": [
     {
       "file": "Binary_Search/2285D_Reverse_Partition.cpp",
@@ -257,6 +257,12 @@
     },
     {
       "file": "Math/2292E_Blush.cpp",
+      "language": "C++",
+      "status": "SKIPPED",
+      "reason": "Missing test fixtures (input.txt or expected.txt)"
+    },
+    {
+      "file": "Math/2294B_Koshary_II.cpp",
       "language": "C++",
       "status": "SKIPPED",
       "reason": "Missing test fixtures (input.txt or expected.txt)"
