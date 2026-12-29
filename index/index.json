@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T05:32:46.431847+00:00",
+  "generated_at": "2026-12-29T05:34:11.541145+00:00",
   "stats": {
-    "total_solved": 68,
+    "total_solved": 69,
     "by_language": {
       "Go": 37,
-      "C++": 31
+      "C++": 32
     },
     "categories_count": 13
   },
@@ -737,6 +737,18 @@
         "formula_used": "Count maximal contiguous runs of length >= 2 (indices i >= 1 where s[i] == s[i-1] and (i == 1 || s[i-1] != s[i-2])).",
         "language": "Go",
         "file": "Strings/2293A_Sticky_Key.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2294A",
+        "problem_name": "Domino String",
+        "title": "Domino String",
+        "category": "Strings / Greedy",
+        "time_complexity": "O(N) -> Single-pass streaming scan counting the leading character run per test case.",
+        "space_complexity": "O(1) -> Zero dynamic allocations with streaming character reads over 64 KB raw I/O buffers.",
+        "formula_used": "Let k be the length of the maximal prefix with s[0..k-1] == s[0]. No character in s[0..k-1] can be preceded by a distinct character, while any suffix after index k-1 collapses inductively via s[k-1] != s[k]; minimum length is k.",
+        "language": "C++",
+        "file": "Strings/2294A_Domino_String.cpp",
         "has_tests": false
       }
     ],
