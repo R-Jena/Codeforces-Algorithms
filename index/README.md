@@ -90,6 +90,12 @@ Automated problem index categorized by algorithmic taxonomy.
 | [Problem from Yuzhnouralsk](../Prefix_Sum/2289D_Problem_from_Yuzhnouralsk.cpp) | Prefix Sum / Divide and Conquer / Math | O(N log N) -> Flat-array Merge Sort inversion count. | O(N) -> Two static long long arrays (~3.2 MB), ZERO heap allocation. | Op at i swaps P[i-1] and P[i]. Valid iff all P[k] >= 0; min ops = inversions(P[1..n]). |
 | [Double Split Experiment](../Prefix_Sum/2294C_Double_Split_Experiment.go) | Prefix Sum / Math / Hashing | O(N) -> Single-pass prefix sum construction and divisor-filtered sweep with O(1) versioned hash table resets. | O(N) -> Zero-allocation static int32 prefix array (~800 KB) and 16384-slot open-addressing hash table (~192 KB) with 64 KB raw I/O buffers. | P_i * (S - P_j) = P_j - P_i rearranges to (P_i + 1) * (T - P_j) = T where T = S + 1. If T == 0: count pairs (i < j) with P_i == -1 or P_j == 0; else count divisor pairs via static hash table. |
 
+## Segment Trees
+
+| Problem | Category | Time | Space | Formula/Notes |
+|---|---|---|---|---|
+| [Minus 1 and Minus 2](../Segment_Trees/2293F_Minus_1_and_Minus_2.go) | Segment Trees / Data Structures / Math | O((N + Q) * (B + log(N/B))) -> 16-element L1-blocked iterative segment tree (2*M layout) with O(1) monoid composition. | O(N) -> ~3 MB total heap: residue-collapsed 48-byte nodes + 1-byte packed metadata (1.8 MB L3-resident tree) and 1.2 MB int32 array. | Since L_i and -r_i both share residue -S_i (mod 3), the 3 floor values m[0..2] collapse to a single scalar lower bound b via m[s] = b + ((-s - sum3 - b) mod 3), shrinking each parity chain from 40 B to 24 B. |
+
 ## Sorting
 
 | Problem | Category | Time | Space | Formula/Notes |
