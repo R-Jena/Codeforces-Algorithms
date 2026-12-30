@@ -221,6 +221,41 @@ func computeModuloState(x, y, k int64) int64 {
 }
 ```
 
+**सेगमेंट ट्रीज़ (Segment Trees) &mdash; इटरेटिव बॉटम-अप मोनॉइड कंपोज़िशन:**
+-   **फॉर्मूला:** लीव्स को `[n..2n-1]` पर मैप करके `tree[p >> 1] = merge(tree[p], tree[p ^ 1])` द्वारा एसोसिएटिव (नॉन-कम्यूटेटिव सहित) मोनॉइड्स को कम्बाइन करता है और बिना रिकर्शन के `O(log N)` में `[l, r)` क्वेरी रिज़ॉल्व करता है।
+```go
+// एसोसिएटिव मोनॉइड्स के लिए इटरेटिव 2*N बॉटम-अप सेगमेंट ट्री; टाइम: O(log N), स्पेस: O(N)
+type SegTree[T any] struct {
+	n     int
+	tree  []T
+	id    T
+	merge func(a, b T) T
+}
+
+func (st *SegTree[T]) Update(idx int, val T) {
+	p := st.n + idx
+	st.tree[p] = val
+	for p >>= 1; p >= 1; p >>= 1 {
+		st.tree[p] = st.merge(st.tree[p<<1], st.tree[p<<1|1])
+	}
+}
+
+func (st *SegTree[T]) Query(l, r int) T {
+	resL, resR := st.id, st.id
+	for l, r = l+st.n, r+st.n; l < r; l, r = l>>1, r>>1 {
+		if l&1 == 1 {
+			resL = st.merge(resL, st.tree[l])
+			l++
+		}
+		if r&1 == 1 {
+			r--
+			resR = st.merge(st.tree[r], resR)
+		}
+	}
+	return st.merge(resL, resR)
+}
+```
+
 **मैट्रिसेस (Matrices) &mdash; कंस्ट्रक्टिव बाउंड्री इवैल्यूएशन:**
 -   **फॉर्मूला:** थ्रेशोल्ड वैल्यूज़ `boundary_val = min(row_idx, col_idx) + 1` के आधार पर मैट्रिक्स इनवैरिएंट्स को रिज़ॉल्व करता है।
 ```go
