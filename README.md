@@ -460,5 +460,5 @@ These modules are architected as isolated algorithmic functions stripped of redu
   (c) 2026 Rudranarayan Jena
 </div>
 <p align="center">
- Codeforces &middot; Mathemactics &middot; C++ &middot; Golang
+ Codeforces &middot; Mathematics &middot; C++ &middot; Golang
 </p>

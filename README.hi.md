@@ -461,5 +461,5 @@ make push msg="commit message"
   (c) 2026 Rudranarayan Jena
 </div>
 <p align="center">
- Codeforces &middot; Mathemactics &middot; C++ &middot; Golang
+ Codeforces &middot; Mathematics &middot; C++ &middot; Golang
 </p>
