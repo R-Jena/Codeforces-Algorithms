@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T07:16:54.297621+00:00",
+  "generated_at": "2027-01-01T09:19:39.933769+00:00",
   "stats": {
-    "total_solved": 71,
+    "total_solved": 72,
     "by_language": {
-      "Go": 38,
+      "Go": 39,
       "C++": 33
     },
     "categories_count": 14
@@ -547,6 +547,18 @@
         "formula_used": "Split R = q*(k+1) + r into m = k+1 balanced blocks; maximize R with (a-1) + R*x >= m*(2^q - 1) + r*2^q",
         "language": "C++",
         "file": "Math/2292E_Blush.cpp",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2293D",
+        "problem_name": "Weight of All Permutations",
+        "title": "Weight of All Permutations",
+        "category": "Math / Combinatorics / Sorting",
+        "time_complexity": "O(N) -> Linearity-of-expectation reduction with pass-skipping 10-bit LSD radix sort (n > 512) and zero-alloc pdqsort (n <= 512).",
+        "space_complexity": "O(N) -> Zero-allocation static uint32 arrays (~3.6 MB max BSS, lazily faulted) with 64 KB raw I/O buffers.",
+        "formula_used": "weight(b) = n - sum_{k=1}^{n-1} [b_k == b_{k+1}]. By symmetry across all n! permutations, sum of weights = (n - 1)! * (n^2 - sum_v c_v * (c_v - 1)) mod 998244353.",
+        "language": "Go",
+        "file": "Math/2293D_Weight_of_All_Permutations.go",
         "has_tests": false
       },
       {
