@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T09:19:39.933769+00:00",
+  "generated_at": "2027-01-02T05:00:24.653699+00:00",
   "stats": {
-    "total_solved": 72,
+    "total_solved": 73,
     "by_language": {
-      "Go": 39,
+      "Go": 40,
       "C++": 33
     },
     "categories_count": 14
@@ -899,6 +899,18 @@
         "formula_used": "One train stops everywhere; skip contiguous [i+1..j] on the second train to minimize max(M - P[i], P[j], M + P[i] - P[j]) via two pointers.",
         "language": "Go",
         "file": "Two_Pointers/2287B_Satori_Komeiji_and_the_Metro.go",
+        "has_tests": false
+      },
+      {
+        "problem_id": "2293C",
+        "problem_name": "Suitable Pairs",
+        "title": "Suitable Pairs",
+        "category": "Two Pointers / Hashing",
+        "time_complexity": "O(N) -> Single-pass streaming scan tracking the distinct-subarray left boundary and last two positions via randomized open-addressing hashing.",
+        "space_complexity": "O(N) -> Zero-allocation static 4 MB BSS hash table (dynamically masked to O(n) per test case) with 64 KB raw I/O buffers.",
+        "formula_used": "Subarray (i, j) has pairwise distinct elements iff i >= M[j-1] = max_{k < j} prev[k]. Since (i, j) can contain at most one copy of a_j, only i in {last1[a_j], last2[a_j]} can qualify; count those >= max(1, M[j-1]).",
+        "language": "Go",
+        "file": "Two_Pointers/2293C_Suitable_Pairs.go",
         "has_tests": false
       }
     ]
